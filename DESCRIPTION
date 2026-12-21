@@ -36,4 +36,4 @@ Encoding: UTF-8
 biocViews:
     DataImport,
     DataRepresentation
-Config/roxygen2/version: 8.1.0
+Config/roxygen2/version: 8.1.2

@@ -88,14 +88,3 @@ readArray <- function(path, metadata, ...) {
 
     ReloadedArray(path=path, seed=out)
 }
-
-##############################
-######### OLD STUFF ##########
-##############################
-
-#' @export
-loadArray <- function(info, project) {
-    .Deprecated(old = "loadArray", new = "readArray")
-    seed <- .createRawArraySeed(info, project=project, names=TRUE)
-    DelayedArray(seed)
-}
