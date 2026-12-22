@@ -7,7 +7,7 @@
 \title{Delayed no-op base class}
 \description{
 A DelayedArray layer that does not modify the contents of its seed.
-Generics like \code{\link[DelayedArray]{extract_array}} simply call the corresponding method for the seed.
+Generics like \code{\link[S4Arrays]{extract_array}} simply call the corresponding method for the seed.
 DelayedNoOp subclasses are used by \pkg{alabaster.matrix} to provide metadata that persists throughout delayed operations,
 see \linkS4class{ReloadedArraySeed} and \linkS4class{ToBeRealizedArraySeed} for more details.
 }
