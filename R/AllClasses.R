@@ -1,15 +1,3 @@
-#' @export
-#' @importClassesFrom DelayedArray DelayedAbind
-setClass("AmalgamatedArraySeed", contains="DelayedAbind", slots=c(samples = "character"))
-
-#' @export
-#' @importClassesFrom DelayedArray DelayedArray
-setClass("AmalgamatedArray", contains="DelayedArray", slots=c(seed = "AmalgamatedArraySeed"))
-
-#' @export
-#' @importClassesFrom DelayedArray DelayedMatrix
-setClass("AmalgamatedMatrix", contains=c("AmalgamatedArray", "DelayedMatrix"))
-
 #' Delayed no-op base class 
 #'
 #' A DelayedArray layer that does not modify the contents of its seed.
