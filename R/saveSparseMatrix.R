@@ -228,6 +228,9 @@ setMethod("h5_write_sparse_matrix", "SVT_SparseMatrix", function(x, handle, deta
     h5_write_attribute(handle, "layout", "CSC", scalar=TRUE)
 })
 
+#' @importFrom SparseArray read_block_as_sparse
+#' @keywords internal
+#' @noRd
 setMethod("h5_write_sparse_matrix", "ANY", function(x, handle, details, ...) {
     cd <- chunkdim(x)
     if (is.null(cd) || !isFALSE(ncol(x) / cd[2] >= nrow(x) / cd[1])) { # i.e., number of chunks per row >= number of chunks per column, indicating it's easier to extract by column.

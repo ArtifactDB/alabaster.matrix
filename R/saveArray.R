@@ -140,7 +140,7 @@ setMethod("saveObject", "denseMatrix", function(x, path, array.dedup.session=NUL
 ######### INTERNALS ##########
 ##############################
 
-#' @importFrom DelayedArray RegularArrayGrid
+#' @importFrom S4Arrays RegularArrayGrid
 create_output_grid <- function(dims, chunks, max.size) {
     spacings <- chunks
     for (d in seq_along(spacings)) {

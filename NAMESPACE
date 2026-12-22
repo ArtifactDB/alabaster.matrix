@@ -56,7 +56,6 @@ importFrom(BiocGenerics,
 )
 importFrom(DelayedArray,
   DelayedArray,
-  RegularArrayGrid,
   blockApply,
   currentViewport,
   getAutoBlockLength,
@@ -74,13 +73,15 @@ importFrom(HDF5Array,
 importFrom(Matrix,t)
 importFrom(Rcpp,sourceCpp)
 importFrom(S4Arrays,
+  RegularArrayGrid,
   extract_array,
   is_sparse
 )
 importFrom(S4Vectors,new2)
 importFrom(SparseArray,
   extract_sparse_array,
-  nzvals
+  nzvals,
+  read_block_as_sparse
 )
 importFrom(alabaster.base,saveObject)
 useDynLib(alabaster.matrix, .registration=TRUE)
